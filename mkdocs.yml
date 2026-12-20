@@ -3,7 +3,7 @@ site_name: Notes radiologiques
 nav:
   - Echo.md
   - Radio.md
-  - TDM.md
+  - Scanner.md
   - IRM neuro.md
   - Outils:
     - PSAd: outils/PSAd.md

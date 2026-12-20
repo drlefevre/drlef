@@ -1,5 +1,3 @@
-# TDM
-
 === "crâne"
 
     === "TC"
@@ -74,7 +72,8 @@
 
         <figure markdown="span">
             [C'est quoi ce truc dans l'**œil**](https://onclepaul.fr/wp-content/uploads/2011/07/C_est-quoi-ce-truc-dans-l_oeil-JFR-2018.pdf){:target="_blank"}  
-            [Lésions de la **voute** crânienne](https://www.ajronline.org/doi/10.2214/AJR.14.13415){:target="_blank"} ([médiathèque SFR](https://lamediatheque.radiologie.fr/mediatheque/media.aspx?mediaId=11915&channel=3277){:target="_blank"})  
+            [Lésions de la **voute crânienne**](https://www.ajronline.org/doi/10.2214/AJR.14.13415){:target="_blank"}  
+            [Lésions osseuses de la **base du crâne**](https://radiopaedia.org/articles/tumors-of-the-base-of-skull-differential-diagnosis){:target="_blank"}  
             [Elargissement des espaces liquidiens de la **fosse postérieure**](https://onclepaul.fr/wp-content/uploads/2011/07/Malformations-kystiques-et-pseudo-kystiques-de-la-fosse-post%C3%A9rieure-JFR-2018.pdf){:target="_blank"}  
         </figure>
 
