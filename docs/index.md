@@ -813,11 +813,10 @@
 
     === "ASP"
         ```
-        Absence d'air libre sous les coupoles diaphragmatiques.
-        Absence de niveaux hydro-aériques visibles.
+        Absence de dilatation des anses intestinales.
         Coprostase banale dans le cadre colique.
         Bases pulmonaires sans particularité.
-        Pas d'anomalie des structures osseuses.
+        Pas d'anomalie dans les structures osseuses.
         ``` 
 
     === "OPN"
@@ -835,8 +834,6 @@
 
         === "vieux"
             ```
-            Acquisition hélicoïdale sur le crâne sans injection.
-
             Structures médianes encéphaliques en place.
             Elargissement passif des espaces liquidiens intra et péri-cérébraux.
             Absence de processus expansif intracrânien.
@@ -848,8 +845,6 @@
 
         === "jeune"
             ```
-            Acquisition hélicoïdale sur le crâne sans injection.
-
             Structures médianes encéphaliques en place.
             Intégrité des espaces liquidiens intra et péri-cérébraux.
             Absence de processus expansif intracrânien.
@@ -859,12 +854,31 @@
             Cadre osseux sans particularité.
             ``` 
 
+            === "céphalée IV-"
+            ```
+            Structures médianes encéphaliques en place. Pas d'hydrocéphalie.
+            Pas de lésion hémorragique intra ou péri-cérérable récente.
+            Absence de processus expansif intracrânien.
+            Pas d'anomalie en fosse postérieure.
+            Cadre osseux sans particularité.
+            ```
+
+            === "céphalée IV+"
+            ```
+            Structures médianes encéphaliques en place. Pas d'hydrocéphalie.
+            Pas de lésion hémorragique intra ou péri-cérérable récente.
+            Absence de processus expansif intracrânien.
+            Pas d'anomalie en fosse postérieure.
+            Pas d'image d'addition artérielle.
+            Sinus veineux perméables.
+            Cadre osseux sans particularité.
+            ```
+            faire le [veineux à 45 sec](https://radiopaedia.org/articles/ct-cerebral-venography-protocol){:target="_blank"}
+
     === "thorax"
 
         === "sans"
             ```
-            Acquisition hélicoïdale sur le thorax sans injection.
-
             Intégrité de la trachée et des bronches proximales.
             Pas de nodule suspect dans le parenchyme pulmonaire.
             Pas d'adénomégalie médiastino-hilaire ni axillaire.
@@ -875,8 +889,6 @@
 
         === "EP"
             ```
-            Acquisition hélicoïdale sur le thorax après injection au temps artériel.
-
             Pas d'embolie pulmonaire jusqu'au niveau segmentaire.
             Absence de dilatation des cavités cardiaques droites.
             Pas d'adénomégalie ni d'épanchement pleuro-péricardique.
@@ -885,11 +897,18 @@
             Pas d'anomalie dans le cadre osseux.
             ``` 
 
+        === "hémoptysie"
+            ```
+            Absence d'hypervascularisation systémique bronchique ou non bronchique.
+            Pas de condensation ni de verre dépoli dans le parenchyme pulmonaire.
+            Pas d'adénomégalie ni d'épanchement pleuro-péricardique.
+            Coupes sous-diaphragmatiques sans particularité.
+            Pas d'anomalie dans le cadre osseux.
+            ``` 
+
     === "AP"
         === "vieux"
             ```
-            Acquisitions hélicoïdales sans puis après injection au temps portal.
-        
             Absence d'épanchement péritonéal.
             Perméabilité des vaisseaux mésentériques et hépatiques.
             Pas d'adénomégalie coeliomésentérique, rétropéritonéale ni pelvienne.
@@ -899,8 +918,6 @@
 
         === "jeune"
             ```
-            Acquisition hélicoïdale après injection au temps portal.
-        
             Absence d'épanchement péritonéal.
             Perméabilité des vaisseaux mésentériques et hépatiques.
             Pas d'adénomégalie coeliomésentérique, rétropéritonéale ni pelvienne.
@@ -910,8 +927,6 @@
 
         === "sans"
             ```
-            Acquisition hélicoïdale abdomino-pelvienne sans injection.
-        
             Pas de dilatation des cavités pyélocalicielles.
             Absence d'image lithiasique urinaire.
             Reins de taille et de morphologie normales.
