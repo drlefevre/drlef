@@ -1,7 +1,24 @@
 site_name: Notes radiologiques
 
 nav:
-  - index.md
+  - US.md
+  - Rad.md
+  - TDM.md
+  - IRM.md
+  - Outils:
+    - PSAd: outils/PSAd.md
+    - Dose: outils/dose.md
+    - Haller: outils/haller.md
+    - RECIST: outils/recist.md
+    - Cheson: outils/cheson.md
+    - Prostate: outils/prostate.md
+    - Thyroïde: outils/thyroide.md
+    - NASCET: outils/nascet.md
+    - Volumes: outils/volumes.md
+    - Fleischner: outils/fleischner.md
+    - Temps de doublement: outils/doublement.md
+    - MR parkinsonism index: outils/mrpi.md
+    - Biométrie neuropédiatrie: outils/biometrie.md
   - Femme:
     - Urg: femme/urg.md
     - EPP: femme/EPP.md
@@ -14,7 +31,6 @@ nav:
     - Malformations: femme/malformations.md
     - Puberté précoce: femme/puberte.md
   - Thorax:
-    - Urgences: thorax/ep.md
     - Nodules: thorax/nodules.md
     - Médiastin: thorax/mediastin.md
     - Infections: thorax/infections.md
@@ -30,6 +46,7 @@ nav:
     - Malfo: cardio/malfo.md
     - Score CAC: cardio/cac.md
     - CAD-RADS: cardio/cadrads.md
+    - Dissection Ao: thorax/dissec.md
   - Neuro:
     - Mort: neuro/mort.md
     - AVC: neuro/AVC.md
@@ -79,22 +96,6 @@ nav:
     - Tumeurs: os/tumeurs.md
     - Rachis: os/rachis.md
     - Genou: os/genou.md
-  - PDC: PDC.md
-  - AVP: AVP.md
-  - Outils:
-    - PSAd: outils/PSAd.md
-    - Dose: outils/dose.md
-    - Haller: outils/haller.md
-    - RECIST: outils/recist.md
-    - Cheson: outils/cheson.md
-    - Prostate: outils/prostate.md
-    - Thyroïde: outils/thyroide.md
-    - NASCET: outils/nascet.md
-    - Volumes: outils/volumes.md
-    - Fleischner: outils/fleischner.md
-    - Temps de doublement: outils/doublement.md
-    - MR parkinsonism index: outils/mrpi.md
-    - Biométrie neuropédiatrie: outils/biometrie.md
 
 theme:
   name: material
