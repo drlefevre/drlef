@@ -855,25 +855,25 @@
             ``` 
 
         === "céphalée IV-"
-        ```
-        Structures médianes encéphaliques en place. Pas d'hydrocéphalie.
-        Pas de lésion hémorragique intra ou péri-cérérable récente.
-        Absence de processus expansif intracrânien.
-        Pas d'anomalie en fosse postérieure.
-        Cadre osseux sans particularité.
-        ```
+            ```
+            Structures médianes encéphaliques en place. Pas d'hydrocéphalie.
+            Pas de lésion hémorragique intra ou péri-cérérable récente.
+            Absence de processus expansif intracrânien.
+            Pas d'anomalie en fosse postérieure.
+            Cadre osseux sans particularité.
+            ```
 
         === "céphalée IV+"
-        ```
-        Structures médianes encéphaliques en place. Pas d'hydrocéphalie.
-        Pas de lésion hémorragique intra ou péri-cérérable récente.
-        Absence de processus expansif intracrânien.
-        Pas d'anomalie en fosse postérieure.
-        Pas d'image d'addition artérielle.
-        Sinus veineux perméables.
-        Cadre osseux sans particularité.
-        ```
-        faire le [veineux à 45 sec](https://radiopaedia.org/articles/ct-cerebral-venography-protocol){:target="_blank"}
+            ```
+            Structures médianes encéphaliques en place. Pas d'hydrocéphalie.
+            Pas de lésion hémorragique intra ou péri-cérérable récente.
+            Absence de processus expansif intracrânien.
+            Pas d'anomalie en fosse postérieure.
+            Pas d'image d'addition artérielle.
+            Sinus veineux perméables.
+            Cadre osseux sans particularité.
+            ```
+            faire le [veineux à 45 sec](https://radiopaedia.org/articles/ct-cerebral-venography-protocol){:target="_blank"}
 
     === "thorax"
 
