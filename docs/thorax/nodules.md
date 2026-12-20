@@ -1,9 +1,5 @@
 # Nodules pulmonaires (6 - 30 mm)
 
-<figure markdown="span">
-    ![](assets/anat.jpg){width="750"}
-</figure>
-
 !!! warning "**Critères de malignité** = spicules, rétractile, bronchogramme, périkystique"
 
 !!! info "**FDR de malignité** = tabac, atcd familial, emphysème/fibrose, âge avancé"

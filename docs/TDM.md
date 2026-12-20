@@ -28,8 +28,28 @@
         ```
 
         <figure markdown="span">
-            [Trauma **dent**aire](https://www.maxilloclic.com/traumatisme-sur-dent-definitive){:target="_blank"}  
+            ![](assets/mandibule.jpg){width="800"}
+            bifocale dans 30% des cas, /!\ nerf alvéolaire inférieur (V3), [trauma **dent**aire](https://www.maxilloclic.com/traumatisme-sur-dent-definitive){:target="_blank"}  
             </br>
+            ![](assets/rocher.jpg){width="300"}
+        </figure>
+
+        | <div style="color:orange;"> 80% longitudinale </div> | <div style="color:red;"> 20% transversale </div>   |
+        | :----------: | :-------: |
+        | hémotympan, luxation uncudo-malléaire, PFP | cophose, vertiges, PFP |
+        | extralabyrinthique ++ ± # tegmen | /!\ translabyrinthique ++ |
+
+        <figure markdown="span">
+            </br>
+            ![](assets/lefort.jpg){width="680"}
+            --------------- **ssi # apophyse ptérygoïde** ---------------  
+            Le Fort 2 et 3 /!\ brèche ostéo-méningée et fistule carotido-caverneuse  
+            </br>
+            ![](assets/CNEMFO.jpg){width="700"}
+            fracture frontale associée ++, /!\ nerf infraorbitaire (V2)   
+            </br>
+            ![](assets/zygoma.jpg){width="800"}
+            muscle masséter => déplacement ++  
         </figure>
 
     === "bilan"
@@ -78,6 +98,41 @@
         <figure markdown="span">
             faire le [veineux à 45 sec](https://radiopaedia.org/articles/ct-cerebral-venography-protocol){:target="_blank"}
         </figure>
+
+    === "coma"
+        ```
+        Acquisitions sans puis après injection au temps artériel.
+        
+        Structures médianes encéphaliques en place.
+        Pas de lésion hémorragique intracrânienne récente.
+        Respect des espaces liquidiens intra et péri-cérébraux.
+        Pas d'anomalie des noyaux gris centraux ni en fosse postérieure.
+        Perméabilité du tronc basilsaire des artères du polygone de Willis.
+        Pas de lésion osseuse décelable.
+        ```  
+
+    === "mort"
+        !!! info "Conditions"
+            - **6h après abolition des réflexes du tronc cérébral**
+            - PAM > 65 mmHg et diurèse > 100 ml/h
+
+        ``` title="IV-, 20s, 60s après injection de 2 ml/kg (max 120) à 3 cc/s"
+        Opacification satisfaisante des artères temporales superficielles.
+
+        Absence de rehaussement de la vascularisation intracrânienne :
+        - Artères corticales (M4) de l’artère cérébrale moyenne droite 
+        - Artères corticales (M4) de l’artère cérébrale moyenne gauche
+        - Veine cérébrale interne droite
+        - Veine cérébrale interne gauche
+        ```
+
+        <figure markdown="span">
+            ![](assets/mort.jpg){width="600"}
+        </figure>
+
+        !!! info "Arrêt circulatoire cérébral"
+            - score 4/4 avec absence d'opacification des branches corticales (M4) des ACM sur une coupe passant par le toit des ventricules latéraux
+            - score 3/4 avec absence de rehaussement des veines cérébrales internes : possibilité d'opacification unilatérale d'une ou deux branches corticales de l'ACM
 
 === "thorax"
 
@@ -219,7 +274,7 @@
 
 === "AVP"
     ```
-    Acquisitions sans injection sur le crâne et le rachis cervical ainsi que sur l'abdomen et le pelvis.
+    Acquisitions sans injection sur le crâne, le rachis cervical, l'abdomen et le pelvis.
     Acquisition après injection au temps artériel sur le thorax, l'abdomen et le pelvis.
     Acquisition au temps veineux sur l'abdomen et le pelvis.
     
@@ -382,7 +437,7 @@
     ```title="H"    
     Cher confrère, 
 
-    Nous avons convoqué votre patient pour la réalisation d'une 
+    Nous avons convoqué votre patient pour la réalisation d'une TDM
 
     Malheureusement celui-ci ne s'est pas présenté à son rendez-vous.
 
@@ -394,7 +449,7 @@
     ```title="F"  
     Cher confrère, 
 
-    Nous avons convoqué votre patiente pour la réalisation d'une 
+    Nous avons convoqué votre patiente pour la réalisation d'une TDM
 
     Malheureusement celle-ci ne s'est pas présentée à son rendez-vous.
 

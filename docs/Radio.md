@@ -1,4 +1,4 @@
-# Rad
+# Radio
 
 === "thorax"
     ```title="vieux"
