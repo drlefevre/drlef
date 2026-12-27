@@ -74,3 +74,38 @@
 .result .title { opacity:.6}
 .actions { margin:.25rem 0 .5rem; }
 .actions button { font-size:.8rem; border:1px solid var(--md-default-fg-color--lighter); background:transparent; border-radius:.5rem; padding:.4rem .7rem; cursor:pointer; }
+
+
+/* Navigation sur une seule ligne */
+@media screen and (min-width: 76.25em) {
+
+  .md-header__title {
+    visibility: hidden;
+  }
+
+  .md-header .md-tabs {
+    position: absolute;
+    top: 0;
+    left: max(3rem, calc(50% - 27.5rem));
+    width: max-content;
+    background: transparent;
+  }
+
+  .md-tabs__link {
+    font-size: .8rem;
+    font-weight: 400;
+  }
+
+  .md-tabs__item--active .md-tabs__link {
+    font-weight: 700;
+  }
+
+}
+
+
+/* Masquer le nom de l'onglet dans la colonne de gauche */
+@media screen and (min-width: 76.25em) {
+  .md-nav--lifted > .md-nav__list > .md-nav__item--active > .md-nav__link {
+    display: none;
+  }
+}

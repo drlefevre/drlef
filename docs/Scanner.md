@@ -203,6 +203,20 @@
         Bases pulmonaires et cadre osseux sans lésion significative.
         ```
 
+        <figure markdown="span">
+            ![](assets/lithiase.jpg){width=650"}
+            passage spontané possible ↬ 6-8 mm
+            </br>
+            ![](assets/fornix.jpg){width=300"}
+            rupture de fornix = complication mineure
+            </br></br>
+            ![](assets/infarct.jpg){width=300"}
+            TDM nég <b>H>50a</b> /!\ infarctus
+            </br></br>
+            ![](assets/calcinose.jpg){width=300"}
+            [néphrocalcinose](https://radiopaedia.org/articles/medullary-nephrocalcinosis){:target="_blank"} médullaire = hyperpara, [Cacchi-Ricci](https://radiopaedia.org/articles/medullary-sponge-kidney){:target="_blank"}
+        </figure>
+
     === "F3"
         ```
         Acquisition hélicoïdale sans injection sur l'abdomen.
@@ -250,12 +264,29 @@
         Pas d'anomalie dans le cadre osseux.
         ```
 
+    === "pelviscanner"
+        ```
+        Acquisition basse dose centrée sur le pelvis.
+        ```
+        
+        ```
+        Diamètre promonto-rétropubien :  cm (N > 10,5 cm)
+        Diamètre transverse médian :  cm (N > 12,5 cm)
+        Indice de Magnin (PRP + TM) :  (favorable si > 23)
+        Diamètre bi-épineux :  cm (N > 10 cm)
+        Présentation fœtale : 
+        ```
+
+        <figure markdown="span">
+            ![](assets/pelviscanner.jpg){width="700"}  
+            [![](assets/presfoetale.jpg){width="700"}](https://clemedicine.com/6-foetus-normal-etude-morphologique-et-depistage/){:target="_blank"}
+            1/2 : **96% céphalique** fléchie/défléchie  
+            3/4 : **3% siège** complet/décomplété  
+            5 : 0,5% transverse   
+        </figure>    
+
 === "TAP"
     ```
-    Acquisition hélicoïdale sans injection sur l'abdomen.
-    Acquisition thoraco-abdominale après injection au temps artériel.
-    Acquisition abdomino-pelvienne au temps portal.
-
     Thorax :
     Intégrité de la trachée et des bronches proximales.
     Pas de nodule suspect dans le parenchyme pulmonaire.
@@ -430,30 +461,3 @@
     !!! warning "[Hyperthyroïdie non équilibrée](https://www.radiologie.fr/sites/www.radiologie.fr/files/medias/documents/CIRTACI%20Fiche%20Thyro%C3%AFde%2029%2009%202009_0.pdf){:target="_blank"}"
         - CI absolue
         - scintigraphie thyroïdienne et IRA-thérapie > M2 après injection
-
-=== "Pas venu"
-
-    ```title="H"    
-    Cher confrère, 
-
-    Nous avons convoqué votre patient pour la réalisation d'une TDM
-
-    Malheureusement celui-ci ne s'est pas présenté à son rendez-vous.
-
-    Sensible à votre confiance, 
-
-    Bien confraternellement,
-    ```
-
-    ```title="F"  
-    Cher confrère, 
-
-    Nous avons convoqué votre patiente pour la réalisation d'une TDM
-
-    Malheureusement celle-ci ne s'est pas présentée à son rendez-vous.
-
-    Sensible à votre confiance, 
-
-    Bien confraternellement,
-    ```
-    

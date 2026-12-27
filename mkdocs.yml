@@ -1,10 +1,14 @@
 site_name: Notes radiologiques
 
 nav:
-  - Echo.md
-  - Radio.md
-  - Scanner.md
-  - IRM neuro.md
+  - Examens:
+    - Echo.md
+    - Radio.md
+    - Scanner.md
+    - IRM neuro.md
+    - IRM dig uro.md
+    - IRM femme.md
+    - interventionnel.md
   - Outils:
     - PSAd: outils/PSAd.md
     - Dose: outils/dose.md
@@ -19,79 +23,68 @@ nav:
     - Temps de doublement: outils/doublement.md
     - MR parkinsonism index: outils/mrpi.md
     - Biométrie neuropédiatrie: outils/biometrie.md
-  - Femme:
-    - Urg: femme/urg.md
-    - EPP: femme/EPP.md
-    - Seins: femme/seins.md
-    - Utérus: femme/uterus.md
-    - Ovaires: femme/ovaires.md
-    - Hystéro: femme/hystero.md
-    - Prolapsus: femme/prolapsus.md
-    - Pelviscanner: femme/pelviscanner.md
-    - Malformations: femme/malformations.md
-    - Puberté précoce: femme/puberte.md
-  - Thorax:
-    - Nodules: thorax/nodules.md
-    - Médiastin: thorax/mediastin.md
-    - Infections: thorax/infections.md
-    - Bronches: thorax/bronches.md
-    - Cavités: thorax/cavites.md
-    - Plèvre: thorax/plevre.md
-    - Malfo: thorax/malfo.md
-    - PID: thorax/PID.md
-  - Cardio:
-    - EI : cardio/EI.md
-    - FA: cardio/FA.md
-    - AAo: cardio/AAo.md
-    - Malfo: cardio/malfo.md
-    - Score CAC: cardio/cac.md
-    - CAD-RADS: cardio/cadrads.md
-    - Dissection Ao: cardio/dissec.md
-  - Neuro:
-    - SEP: neuro/SEP.md
-    - GBM: neuro/gbm.md
-    - h/HTIC: neuro/HTIC.md
-    - Parkinson: neuro/park.md
-    - Démences: neuro/démences.md
-    - Hypophyse: neuro/hypophyse.md
-    - Malfo vasc: neuro/vasc.md
-    - Pédiatrie: neuro/ped.md
-  - ORL:
-    - Parathyroïdes: ORL/parathyroides.md
-    - Amygdalite: ORL/amygdales.md
-    - Tumeurs : ORL/tumeurs.md
-    - Sinus: ORL/sinus.md
-    - CR: ORL/CR.md
-    - Rocher: ORL/rocher.md
-    - Pédiatrie: ORL/ped.md
-  - Uro:
-    - Reins: uro/reins.md
-    - Vessie: uro/vessie.md
-    - Greffon: uro/greffon.md
-    - Lithiase: uro/lithiase.md
-    - Prostate: uro/prostate.md
-    - Ouraque: uro/ouraque.md
-    - Lymphome: uro/lymphome.md
-    - Dérivations: uro/derivations.md
-    - Rétropéritoine: uro/retrope.md
-    - Malformations: uro/malfo.md
-  - Dig:
-    - Anat: dig/anatomie.md
-    - Foie: dig/foie.md
-    - Rate: dig/rate.md
-    - Intestin: dig/intestin.md
-    - Pancréas: dig/pancreas.md
-    - Surrénales: dig/surrénales.md
-    - Œsophage: dig/oesophage.md
-    - Urg péd: dig/pedia.md
-    - Gestes: dig/gestes.md
-  - Os:
-    - Echo et Rx: os/echorx.md
-    - Inflammatoire: os/inflammatoire.md
-    - Fractures: os/fractures.md
-    - Tumeurs: os/tumeurs.md
-    - Rachis: os/rachis.md
-    - Genou: os/genou.md
+  - Notes:
+    - Femme:
+      - Urg: femme/urg.md
+      - Seins: femme/seins.md
+      - Ovaires: femme/ovaires.md
+    - Thorax:
+      - Nodules: thorax/nodules.md
+      - Médiastin: thorax/mediastin.md
+      - Infections: thorax/infections.md
+      - Bronches: thorax/bronches.md
+      - Cavités: thorax/cavites.md
+      - Plèvre: thorax/plevre.md
+      - Malfo: thorax/malfo.md
+      - PID: thorax/PID.md
+    - Cardio:
+      - EI : cardio/EI.md
+      - FA: cardio/FA.md
+      - AAo: cardio/AAo.md
+      - Malfo: cardio/malfo.md
+      - Score CAC: cardio/cac.md
+      - CAD-RADS: cardio/cadrads.md
+      - Dissection Ao: cardio/dissec.md
+    - Neuro:
+      - SEP: neuro/SEP.md
+      - GBM: neuro/gbm.md
+      - h/HTIC: neuro/HTIC.md
+      - Parkinson: neuro/park.md
+      - Démences: neuro/démences.md
+      - Hypophyse: neuro/hypophyse.md
+      - Malfo vasc: neuro/vasc.md
+      - Pédiatrie: neuro/ped.md
+    - ORL:
+      - Parathyroïdes: ORL/parathyroides.md
+      - Amygdalite: ORL/amygdales.md
+      - Tumeurs : ORL/tumeurs.md
+      - Sinus: ORL/sinus.md
+      - CR: ORL/CR.md
+      - Rocher: ORL/rocher.md
+      - Pédiatrie: ORL/ped.md
+    - Uro:
+      - Greffon: uro/greffon.md
+      - Ouraque: uro/ouraque.md
+      - Lymphome: uro/lymphome.md
+      - Dérivations: uro/derivations.md
+      - Rétropéritoine: uro/retrope.md
+      - Malformations: uro/malfo.md
+    - Dig:
+      - Anat: dig/anatomie.md
+      - Foie: dig/foie.md
+      - Rate: dig/rate.md
+      - Intestin: dig/intestin.md
+      - Pancréas: dig/pancreas.md
+      - Surrénales: dig/surrénales.md
+      - Œsophage: dig/oesophage.md
+      - Urg péd: dig/pedia.md
+    - Os:
+      - Echo et Rx: os/echorx.md
+      - Inflammatoire: os/inflammatoire.md
+      - Fractures: os/fractures.md
+      - Tumeurs: os/tumeurs.md
+      - Rachis: os/rachis.md
+      - Genou: os/genou.md
 
 theme:
   name: material
@@ -113,6 +106,9 @@ theme:
   features:
     - content.code.copy
     - toc.integrate
+    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
 
 markdown_extensions:
   - attr_list

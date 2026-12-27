@@ -337,35 +337,67 @@
 
 === "F"
 
-    === "endo jeune"
-        ```
-        Examen par voie suspubienne puis endovaginale après accord de la patiente.
+    === "endo"
 
-        Utérus antéversé antéfléchi mesurant  cm.
-        Endomètre hyperéchogène mesurant  mm.
-        Intégrité du myomètre. Pas de lésion endocavitaire décelable.
-        Absence d'anomalie cervicale, notamment en Doppler couleur.
+        === "jeune"
+            ```
+            Examen par voie suspubienne puis endovaginale après accord de la patiente.
 
-        Pas de dilatation tubaire.
-        Ovaires latéraux, folliculaires, de taille normale.
-        Pas d'épanchement pelvien significatif.
-        Pas de dilatation des cavités pyélocalicielles.
-        ```
+            Utérus antéversé antéfléchi mesurant  cm.
+            Endomètre hyperéchogène mesurant  mm.
+            Intégrité du myomètre. Pas de lésion endocavitaire décelable.
+            Absence d'anomalie cervicale, notamment en Doppler couleur.
 
-    === "endo vieille"
-        ```
-        Examen par voie suspubienne puis endovaginale après accord de la patiente.
+            Pas de dilatation tubaire.
+            Ovaires latéraux, folliculaires, de taille normale.
+            Pas d'épanchement pelvien significatif.
+            Pas de dilatation des cavités pyélocalicielles.
+            ```
 
-        Utérus antéversé antéfléchi mesurant  cm.
-        Endomètre hyperéchogène mesurant  mm.
-        Intégrité du myomètre. Pas de lésion endocavitaire décelable.
-        Absence d'anomalie cervicale, notamment en Doppler couleur.
+        === "vieille"
+            ```
+            Examen par voie suspubienne puis endovaginale après accord de la patiente.
+
+            Utérus antéversé antéfléchi mesurant  cm.
+            Endomètre hyperéchogène mesurant  mm.
+            Intégrité du myomètre. Pas de lésion endocavitaire décelable.
+            Absence d'anomalie cervicale, notamment en Doppler couleur.
+            
+            Ovaires non individualisables.
+            Pas de syndrome de masse pelvien.
+            Pas d'épanchement pelvien significatif.
+            Pas de dilatation des cavités pyélocalicielles.
+            ```
         
-        Ovaires non individualisables.
-        Pas de syndrome de masse pelvien.
-        Pas d'épanchement pelvien significatif.
-        Pas de dilatation des cavités pyélocalicielles.
-        ```
+        <figure markdown="span">
+            ![](assets/figo.jpg){width="730"}
+            0-1-2 sous-muqueux &nbsp;&nbsp;&nbsp; 3-4-5 intramuraux &nbsp;&nbsp;&nbsp; 6-7 sous-séreux  
+            > 5 myomes ou > 5 cm => IRM
+        </figure> 
+        !!! tip "[Endomètre](https://cglre.org/endometre-page-1/){:target="_blank"} (ménopause < 5 mm, < 10 mm si THS)"
+            - phase menstruelle J1-4 = hyperéchogène 1-4 mm
+            - proliférative J5-13 = hypoéchogène 5-9 mm
+            - ovulatoire J14 = aspect en cible 10 mm
+            - sécrétoire J15-28 = hyperéchogène 8-15 mm
+            <figure markdown="span">
+                ![](assets/endometre.jpg){width="550"}
+            </figure>
+        <figure markdown="span">
+            [malposition DIU](https://www.gyneco-online.com/node/2710#:~:text=Il%20existe%20différents%20mal%20positionnements,du%20DIU%20pénètre%20le%20myomètre){:target="_blank"}  
+        </figure>
+        !!! tip "[Adénomyose interne](https://cglre.org/adenomyose1/){:target="_blank"} = 40% des femmes"
+            - focale/diffuse superficielle/profonde (cut-off 1/3 myomètre)
+            - IRM = microkystes sous-endométriaux ± sang, **ZJ ≥ 12 mm** et > 40% du myomètre
+            - écho = utérus globuleux, **interface floue** endo/myomètre, microlacunes myométriales
+            <figure markdown="span">
+                [![](assets/adenomyose.jpg){width="800"}](https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.14806){:target="_blank"}  
+                (a) épaississement asymétrique, (b) microkystes, (c) plages hyperéchogènes, (d) cônes d'ombre radiaires, (e) aspect strié, (f) vascularisation translésionnelle, (g) zone jonctionnelle irrégulière ou interrompue (h)
+            </figure>
+        
+        !!! tip "[Tamoxifène](https://radiopaedia.org/articles/tamoxifen-associated-endometrial-changes-2){:target="_blank"}"
+            - **épaississement glandulo-kystique** de l'endomètre (mais /!\ K RR 1,6)
+            - polypes glandulo-kystiques, ↗ myomes et adénomyose
+        </br>
 
     === "sus-pub"
         ```
@@ -430,32 +462,22 @@
 
         <p style="text-align: center">écho à <b>J3</b> du cycle, réserve ovarienne faible si < 5 follicules/ovaire</p>
 
-    <figure markdown="span">
-        ![](assets/figo.jpg){width="300"}
-        0-1-2 sous-muqueux &nbsp;&nbsp;&nbsp; 3-4-5 intramuraux &nbsp;&nbsp;&nbsp; 6-7 sous-séreux  
-        > 5 myomes ou > 5 cm => IRM
-    </figure> 
-    !!! tip "[Endomètre](https://cglre.org/endometre-page-1/){:target="_blank"} (ménopause < 5 mm, < 10 mm si THS)"
-        - phase menstruelle J1-4 = hyperéchogène 1-4 mm
-        - proliférative J5-13 = hypoéchogène 5-9 mm
-        - ovulatoire J14 = aspect en cible 10 mm
-        - sécrétoire J15-28 = hyperéchogène 8-15 mm
-        <figure markdown="span">
-            ![](assets/endometre.jpg){width="550"}
-        </figure>
-    <figure markdown="span">
-        [malposition DIU](https://www.gyneco-online.com/node/2710#:~:text=Il%20existe%20différents%20mal%20positionnements,du%20DIU%20pénètre%20le%20myomètre){:target="_blank"}  
-    </figure>
-    !!! tip "[Adénomyose interne](https://cglre.org/adenomyose1/){:target="_blank"} = 40% des femmes"
-        - focale/diffuse superficielle/profonde (cut-off 1/3 myomètre)
-        - IRM = microkystes sous-endométriaux ± sang, **ZJ ≥ 12 mm** et > 40% du myomètre
-        - écho = utérus globuleux, **interface floue** endo/myomètre, microlacunes myométriales
-        <figure markdown="span">
-            [![](assets/adenomyose.jpg){width="800"}](https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.14806){:target="_blank"}  
-            (a) épaississement asymétrique, (b) microkystes, (c) plages hyperéchogènes, (d) cônes d'ombre radiaires, (e) aspect strié, (f) vascularisation translésionnelle, (g) zone jonctionnelle irrégulière ou interrompue (h)
-        </figure>
-    
-    !!! tip "[Tamoxifène](https://radiopaedia.org/articles/tamoxifen-associated-endometrial-changes-2){:target="_blank"}"
-        - **épaississement glandulo-kystique** de l'endomètre (mais /!\ K RR 1,6)
-        - polypes glandulo-kystiques, ↗ myomes et adénomyose
-    </br>
+    === "puberté précoce"
+        ```
+        Reins de taille et de morphologie normales.
+        Utérus tubulaire antéversé mesurant  mm de longueur.
+        Rapport col sur corps < 1 et endomètre non individualisable.
+        Ovaires latéro-utérins oligofolliculaires mesurant à droite et à gauche  ml.
+        Vessie en faible réplétion sans anomalie. Pas d'épanchement péritonéal.
+        ```
+
+        |  | [état prépubère](https://dumas.ccsd.cnrs.fr/dumas-01371881/document){:target="_blank"} | imprégnation œstrogénique |
+        | :---: | :---: |:---: |
+        | `longueur utérus` | < 35 mm | > 45 mm |
+        | `morphologie` | tubulaire | piriforme |
+        | `épaisseur corps/col` | ≤ 1 | > 1 |
+        | `endomètre` | non visible | épaissi |
+        | `ovaires` | < 25 mm / < 1 ml | > 25 mm / > 2 ml |
+        | `follicules` | rares et < 5 mm | multiples |
+
+        !!! warning "Tumeur ovarienne sécrétant des œstrogènes ?"

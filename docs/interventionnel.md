@@ -1,5 +1,3 @@
-# Gestes interventionnels
-
 <figure markdown="span">
     [Gestion des anticoagulants](https://fluidifiants.radiolor.fr){:target="_blank"}  
     /!\ **TP > 50%**, **plaquettes > 60** G/L, **TCA < 1,5**
