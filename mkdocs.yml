@@ -2,7 +2,7 @@ site_name: Notes radiologiques
 
 nav:
   - Examens:
-    - Echo.md
+    - index.md
     - Radio.md
     - Scanner.md
     - IRM neuro.md
