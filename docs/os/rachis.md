@@ -14,8 +14,8 @@
     En L1-L2 : Le disque est en place. Pas de rétrécissement canalaire ou foraminal. 
     En L2-L3 : Le disque est en place. Pas de rétrécissement canalaire ou foraminal. 
     En L3-L4 : Le disque est en place. Pas de rétrécissement canalaire ou foraminal. 
-    En L4-L5 : Etalement discal global avec composante foraminale, sans rétrécissement canalaire ou foraminal significatif ni argument en faveur d’un conflit discoradiculaire.
-    En L5-S1 : Etalement discal global avec composante foraminale, sans rétrécissement canalaire ou foraminal significatif ni argument en faveur d’un conflit discoradiculaire.
+    En L4-L5 : Etalement discal global avec composante foraminale , sans rétrécissement canalaire ou foraminal significatif ni argument en faveur d’un conflit discoradiculaire.
+    En L5-S1 : Etalement discal global avec composante foraminale , sans rétrécissement canalaire ou foraminal significatif ni argument en faveur d’un conflit discoradiculaire.
     ```
 
     <figure markdown="span">

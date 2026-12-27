@@ -184,7 +184,7 @@
         </figure>
 
 === "AP"
-    === "IV+"
+    === "veineux"
         ```
         Absence d'épanchement péritonéal.
         Perméabilité des vaisseaux mésentériques et hépatiques.
@@ -193,7 +193,7 @@
         Bases pulmonaires et cadre osseux sans lésion significative.
         ```   
 
-    === "sans"
+    === "CN"
         ```
         Pas de dilatation des cavités pyélocalicielles.
         Absence d'image lithiasique urinaire.
@@ -217,12 +217,21 @@
             [néphrocalcinose](https://radiopaedia.org/articles/medullary-nephrocalcinosis){:target="_blank"} médullaire = hyperpara, [Cacchi-Ricci](https://radiopaedia.org/articles/medullary-sponge-kidney){:target="_blank"}
         </figure>
 
-    === "F3"
+    === "hernie"
+        ```
+        Absence de hernie ou autre lésion pariétale.
+        Pas d'adénomégalie coeliomésentérique, rétropéritonéale ni pelvienne.
+        Foie, vésicule, surrénales, reins, pancréas et rate sans particularité.
+        Bases pulmonaires et cadre osseux sans lésion significative.
+        ```        
+
+    === "pancréas"
         ```
         Acquisition hélicoïdale sans injection sur l'abdomen.
         Acquisition après injection au temps artériel sur l'abdomen.
         Acquisition au temps veineux sur l'abdomen et le pelvis.
-    
+        ```
+        ```
         Pancréas de taille et de morphologie normales, sans lésion focale.
         Pas de dilatation du canal pancréatique ni des voies biliaires.
         Vésicule biliaire d'aspect normal, sans image lithiasique.
@@ -233,13 +242,14 @@
         Bases pulmonaires et cadre osseux sans lésion significative.
         ``` 
 
-    === "F4"
+    === "cirrhose"
         ```
         Acquisition hélicoïdale sans injection sur l'abdomen.
         Acquisition après injection au temps artériel sur l'abdomen.
         Acquisition au temps veineux sur l'abdomen et le pelvis.
         Acquisition au temps tardif sur l'abdomen.
-    
+        ```
+        ```    
         Dysmorphie hépatique avec contours bosselés.
         Absence de lésion hépatique hypervascularisée ou en washout.
         Perméabilité des vaisseaux hépatiques afférents et efférents.
@@ -252,7 +262,8 @@
     === "uroTDM"
         ```
         Après injection de furosémide, acquisitions sans puis après injection de produit de contraste aux temps cortical, médullaire et excréteur.
-
+        ```
+        ```
         Absence de lésion décelable dans les voies urinaires.
         Reins de taille et de morphologies normales.
         Absence de lésion rénale suspecte.
@@ -268,7 +279,6 @@
         ```
         Acquisition basse dose centrée sur le pelvis.
         ```
-        
         ```
         Diamètre promonto-rétropubien :  cm (N > 10,5 cm)
         Diamètre transverse médian :  cm (N > 12,5 cm)
@@ -300,6 +310,24 @@
     
     Cadre osseux :
     Absence de lésion suspecte dans les limites de la modalité d'imagerie.
+    ```      
+
+=== "rachis lombaire"
+    ```
+    Dernier disque mobile nommé L5-S1.
+    Pas d'anomalie transitionnelle lombo-sacrée.
+    Respect de la hauteur et bon alignement des corps vertébraux.
+    Pas d'étroitesse constitutionnelle du canal rachidien.    
+    Pas de lésion osseuse suspecte.
+
+    Arthrose zygapophysaire prédominant en  .
+    Discopathie dégénérative prédominant en  .
+
+    En L1-L2 : Le disque est en place. Pas de rétrécissement canalaire ou foraminal. 
+    En L2-L3 : Le disque est en place. Pas de rétrécissement canalaire ou foraminal. 
+    En L3-L4 : Le disque est en place. Pas de rétrécissement canalaire ou foraminal. 
+    En L4-L5 : Etalement discal global avec composante foraminale , sans rétrécissement canalaire ou foraminal significatif ni argument en faveur d’un conflit discoradiculaire.
+    En L5-S1 : Etalement discal global avec composante foraminale , sans rétrécissement canalaire ou foraminal significatif ni argument en faveur d’un conflit discoradiculaire.
     ```      
 
 === "AVP"
