@@ -1,4 +1,4 @@
-# Urgences pédiatriques
+# Pédia
 
 === "app"
     - non compressible, **> 6 mm** (TDM > 7 mm), hyperhémie, hyperécho autour, 25% stercolithe
@@ -71,3 +71,22 @@
     <figure markdown="span">
         ![](assets/testi.jpg){width="500"}
     </figure>
+=== "puberté précoce"
+    ```
+    Reins de taille et de morphologie normales.
+    Utérus tubulaire antéversé mesurant  mm de longueur.
+    Rapport col sur corps < 1 et endomètre non individualisable.
+    Ovaires latéro-utérins oligofolliculaires mesurant à droite et à gauche  ml.
+    Vessie en faible réplétion sans anomalie. Pas d'épanchement péritonéal.
+    ```
+
+    |  | [état prépubère](https://dumas.ccsd.cnrs.fr/dumas-01371881/document){:target="_blank"} | imprégnation œstrogénique |
+    | :---: | :---: |:---: |
+    | `longueur utérus` | < 35 mm | > 45 mm |
+    | `morphologie` | tubulaire | piriforme |
+    | `épaisseur corps/col` | ≤ 1 | > 1 |
+    | `endomètre` | non visible | épaissi |
+    | `ovaires` | < 25 mm / < 1 ml | > 25 mm / > 2 ml |
+    | `follicules` | rares et < 5 mm | multiples |
+
+    !!! warning "Tumeur ovarienne sécrétant des œstrogènes ?"

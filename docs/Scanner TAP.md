@@ -1,137 +1,4 @@
-=== "crâne"
-
-    === "TC"
-
-        ```title="crâne"
-        Structures médianes encéphaliques en place.
-        Pas de lésion hémorragique intra ou péri-cérébrale récente.
-        Bonne aération des sinus de la face et des cellules mastoïdiennes.
-        Pas de lésion osseuse post-traumatique.
-        ```
-        ```title="crâne + rachis cervical"
-        Crâne :
-        Structures médianes encéphaliques en place.
-        Pas de lésion hémorragique intra ou péri-cérébrale récente.
-        Bonne aération des sinus de la face et des cellules mastoïdiennes.
-        Pas de lésion osseuse post-traumatique.
-
-        Rachis cervical :
-        Absence de lésion osseuse traumatique récente.
-        Pas de recul du mur postérieur ni de lésion intracanalaire.
-        Pas d'anomalie des parties molles prévertébrales.
-        Pas de diastasis ou de signe indirect d'entorse grave.
-
-        Absence de lésion hémorragique intra ou péri-cérébrale récente.
-        Pas de fracture cervicale ou de signe indirect d'entorse grave.
-        ```
-
-        <figure markdown="span">
-            ![](assets/mandibule.jpg){width="800"}
-            bifocale dans 30% des cas, /!\ nerf alvéolaire inférieur (V3), [trauma **dent**aire](https://www.maxilloclic.com/traumatisme-sur-dent-definitive){:target="_blank"}  
-            </br>
-            ![](assets/rocher.jpg){width="300"}
-        </figure>
-
-        | <div style="color:orange;"> 80% longitudinale </div> | <div style="color:red;"> 20% transversale </div>   |
-        | :----------: | :-------: |
-        | hémotympan, luxation uncudo-malléaire, PFP | cophose, vertiges, PFP |
-        | extralabyrinthique ++ ± # tegmen | /!\ translabyrinthique ++ |
-
-        <figure markdown="span">
-            </br>
-            ![](assets/lefort.jpg){width="680"}
-            --------------- **ssi # apophyse ptérygoïde** ---------------  
-            Le Fort 2 et 3 /!\ brèche ostéo-méningée et fistule carotido-caverneuse  
-            </br>
-            ![](assets/CNEMFO.jpg){width="700"}
-            fracture frontale associée ++, /!\ nerf infraorbitaire (V2)   
-            </br>
-            ![](assets/zygoma.jpg){width="800"}
-            muscle masséter => déplacement ++  
-        </figure>
-
-    === "bilan"
-        ```title="vieux"
-        Structures médianes encéphaliques en place.
-        Elargissement passif des espaces liquidiens intra et péri-cérébraux.
-        Absence de processus expansif intracrânien.
-        Respect des noyaux gris centraux.
-        Leucopathie périventriculaire d'allure vasculaire.
-        Bonne aération des sinus de la face et des cellules mastoïdiennes.
-        Cadre osseux sans particularité.
-        ```
-        ```title="jeune"
-        Structures médianes encéphaliques en place.
-        Intégrité des espaces liquidiens intra et péri-cérébraux.
-        Absence de processus expansif intracrânien.
-        Respect des noyaux gris centraux.
-        Pas d'anomalie dans la substance blanche.
-        Bonne aération des sinus de la face et des cellules mastoïdiennes.
-        Cadre osseux sans particularité.
-        ``` 
-
-        <figure markdown="span">
-            [C'est quoi ce truc dans l'**œil**](https://onclepaul.fr/wp-content/uploads/2011/07/C_est-quoi-ce-truc-dans-l_oeil-JFR-2018.pdf){:target="_blank"}  
-            [Lésions de la **voute crânienne**](https://www.ajronline.org/doi/10.2214/AJR.14.13415){:target="_blank"}  
-            [Lésions osseuses de la **base du crâne**](https://radiopaedia.org/articles/tumors-of-the-base-of-skull-differential-diagnosis){:target="_blank"}  
-            [Elargissement des espaces liquidiens de la **fosse postérieure**](https://onclepaul.fr/wp-content/uploads/2011/07/Malformations-kystiques-et-pseudo-kystiques-de-la-fosse-post%C3%A9rieure-JFR-2018.pdf){:target="_blank"}  
-        </figure>
-
-    === "céphalée"
-        ```title="IV-"
-        Structures médianes encéphaliques en place. Pas d'hydrocéphalie.
-        Pas de lésion hémorragique intra ou péri-cérérable récente.
-        Absence de processus expansif intracrânien.
-        Pas d'anomalie en fosse postérieure.
-        Cadre osseux sans particularité.
-        ```
-        ```title="IV+"
-        Structures médianes encéphaliques en place. Pas d'hydrocéphalie.
-        Pas de lésion hémorragique intra ou péri-cérérable récente.
-        Absence de processus expansif intracrânien.
-        Pas d'anomalie en fosse postérieure.
-        Pas d'image d'addition artérielle.
-        Sinus veineux perméables.
-        Cadre osseux sans particularité.
-        ```
-        <figure markdown="span">
-            faire le [veineux à 45 sec](https://radiopaedia.org/articles/ct-cerebral-venography-protocol){:target="_blank"}
-        </figure>
-
-    === "coma"
-        ```
-        Acquisitions sans puis après injection au temps artériel.
-        
-        Structures médianes encéphaliques en place.
-        Pas de lésion hémorragique intracrânienne récente.
-        Respect des espaces liquidiens intra et péri-cérébraux.
-        Pas d'anomalie des noyaux gris centraux ni en fosse postérieure.
-        Perméabilité du tronc basilsaire des artères du polygone de Willis.
-        Pas de lésion osseuse décelable.
-        ```  
-
-    === "mort"
-        !!! info "Conditions"
-            - **6h après abolition des réflexes du tronc cérébral**
-            - PAM > 65 mmHg et diurèse > 100 ml/h
-
-        ``` title="IV-, 20s, 60s après injection de 2 ml/kg (max 120) à 3 cc/s"
-        Opacification satisfaisante des artères temporales superficielles.
-
-        Absence de rehaussement de la vascularisation intracrânienne :
-        - Artères corticales (M4) de l’artère cérébrale moyenne droite 
-        - Artères corticales (M4) de l’artère cérébrale moyenne gauche
-        - Veine cérébrale interne droite
-        - Veine cérébrale interne gauche
-        ```
-
-        <figure markdown="span">
-            ![](assets/mort.jpg){width="600"}
-        </figure>
-
-        !!! info "Arrêt circulatoire cérébral"
-            - score 4/4 avec absence d'opacification des branches corticales (M4) des ACM sur une coupe passant par le toit des ventricules latéraux
-            - score 3/4 avec absence de rehaussement des veines cérébrales internes : possibilité d'opacification unilatérale d'une ou deux branches corticales de l'ACM
+# TAP
 
 === "thorax"
 
@@ -181,6 +48,115 @@
 
         <figure markdown="span">
             ![](assets/hemo.jpg){width="720"}
+        </figure>
+
+=== "coeur"
+
+    === "ablation FA"
+
+        ```
+        Pas de thrombus dans l'auricule gauche.
+        Anatomie modale des veines pulmonaires.
+        Aspect normal du septum interatrial.
+        Pas d'anomalie de position de l'œsophage.
+
+        Calcifications coronariennes tritronculaires.
+        Pas d'épanchement pleuro-péripardique ni d'adénomégalie.
+        Pas de lésion significative dans le parenchyme pulmonaire.
+        Coupes sous-diaphragmatiques et cadre osseux sans particularité.
+        ```
+
+        <figure markdown="span">
+            [SFICV](https://www.sficv.com/sites/www.sficv.com/files/2023-09/CR-Ablation-FA-20092018.pdf){:target="_blank"}
+        </figure>
+
+        !!! tip "**Veines pulmonaires** = 30% variantes anatomiques : [classification de Marom](https://www.researchgate.net/figure/Modified-diagram-of-pulmonary-venous-origin-category-by-Marom-et-al-1-BSRLL-basilar_fig1_230834461){:target="_blank"}"
+            - ostium commun
+            - veine surnuméraire
+            - division précoce (< 5 mm après la naissance)
+
+        !!! tip "Anomalies du **septum interatrial**"
+            - FOP et CIA
+            - anévrysme
+            - hypertrophie lipomateuse
+
+        !!! warning "[Complications](https://dumas.ccsd.cnrs.fr/dumas-01215461v1/file/Med_spe_2015_Jacquin.pdf){:target="_blank"}"
+            - 1% AVC/SCA/embolies périph (↬ S2 après le geste)
+            - 1% faux-a/FAV au point de ponction
+            - 1% perforation et tamponnade
+            - 0,3% sténose VP (↘ diamètre 70%)
+            - 0,3% fistule œso-atriale 
+
+    === "score calcique"
+        <figure markdown="span">
+            patients > 40 ans à risque cardiovasculaire intermédiaire (diabétiques ++)  
+            /!\ hypercholestérolémie familiale = risque de plaque hypodense => PDC  
+            RHD ± statines ± AAP si **score > 300 ou > 75è percentile** pour l'âge  
+            </br>
+        </figure>
+
+        ```
+        Score calcique coronarien selon Agatston à , plaçant le patient dans le percentile pour l'âge, le sexe et l'ethnie.
+        Absence d'anomalie de naissance ou de trajet des artères coronaires.
+
+        Coeur de taille normale, sans dilatation des cavités ni thrombus.
+        Absence d'épanchement ou de calcification péricardique.
+        Pas de calcification valvulaire aortique.
+        Aorte tubulaire mesurant  mm.
+
+        Pas d'anomalie pulmonaire ni osseuse significative.
+        ```
+
+        </br>
+
+        |  [score d'Agatston](https://www.jacc.org/doi/10.1016/0735-1097(90)90282-T){:target="_blank"} | risque  | % ECV à 10 ans |
+        | :----------: | :-------: | :----------: |
+        | < 100 | bas | 5% |
+        | 100-400 | intermédiaire | 15% |
+        | > 400 | élevé | 25% |      
+
+    === "coroscanner"
+        ```
+        Score calcique selon Agatston à , correspondant au percentile .
+        Absence d'anomalie de naissance ou de trajet des artères coronaires.
+        Dominance coronarienne droite.
+
+        Analyse de la lumière coronarienne :
+        - TCG : pas d'anomalie pariétale, pas de sténose;
+        - IVA : pas d'anomalie pariétale, pas de sténose;
+        - D1 : pas d'anomalie pariétale, pas de sténose;
+        - D2 : pas d'anomalie pariétale, pas de sténose;
+        - Cx : pas d'anomalie pariétale, pas de sténose;
+        - marginales : pas d'anomalie pariétale, pas de sténose;
+        - CD : pas d'anomalie pariétale, pas de sténose.
+
+        Coeur de taille normale, sans dilatation des cavités ni thrombus.
+        Absence d'épanchement ou de calcification péricardique.
+        Valve aortique tricuspide non calcifiée.
+        Aorte tubulaire mesurant  mm.
+
+        Pas d'anomalie pulmonaire ni osseuse significative.
+        ```
+
+        <figure markdown="span">
+            [CAD-RADS 2.0](https://radiologyassistant.nl/cardiovascular/cad-rads/coronary-artery-disease-reporting-and-data-system){:target="_blank"}
+        </figure>
+
+        |  score | sténose  | interprétation | investigation | 
+        | :----------: | :-------: | :----------: | :-------: |
+        | 0 | 0% | pas de sténose |  |
+        | 1 | 1-24% | sténose minime |  |
+        | 2 | 25-49% | sténose légère |  |
+        | 3 | 50-69% | sténose intermédiaire | test fonctionnel |
+        | 4A | 70-99% sur 1 ou 2 vx | sténose sévère | coro / test f° |
+        | 4B | TCG > 50% / 3 vx > 70% | sténose sévère | coro |
+        | 5 | 100% | occlusion complète | coro |
+        | N | non diagnostic |  | autre examen |
+
+        <figure markdown="span">
+            [![](assets/P.jpg){width="800"}](https://pubs.rsna.org/doi/10.1148/rg.220202?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed){:target="_blank"}  
+            **± HRP** si au moins deux facteurs :
+            [![](assets/HRP.jpg){width="360"}](https://pmc.ncbi.nlm.nih.gov/articles/PMC4135448/){:target="_blank"}  
         </figure>
 
 === "AP"
@@ -310,25 +286,7 @@
     
     Cadre osseux :
     Absence de lésion suspecte dans les limites de la modalité d'imagerie.
-    ```      
-
-=== "rachis lombaire"
-    ```
-    Dernier disque mobile nommé L5-S1.
-    Pas d'anomalie transitionnelle lombo-sacrée.
-    Respect de la hauteur et bon alignement des corps vertébraux.
-    Pas d'étroitesse constitutionnelle du canal rachidien.    
-    Pas de lésion osseuse suspecte.
-
-    Arthrose zygapophysaire prédominant en  .
-    Discopathie dégénérative prédominant en  .
-
-    En L1-L2 : Le disque est en place. Pas de rétrécissement canalaire ou foraminal. 
-    En L2-L3 : Le disque est en place. Pas de rétrécissement canalaire ou foraminal. 
-    En L3-L4 : Le disque est en place. Pas de rétrécissement canalaire ou foraminal. 
-    En L4-L5 : Etalement discal global avec composante foraminale , sans rétrécissement canalaire ou foraminal significatif ni argument en faveur d’un conflit discoradiculaire.
-    En L5-S1 : Etalement discal global avec composante foraminale , sans rétrécissement canalaire ou foraminal significatif ni argument en faveur d’un conflit discoradiculaire.
-    ```      
+    ```   
 
 === "AVP"
     ```
@@ -424,68 +382,4 @@
         !!! warning "Lésion du **complexe ligamentaire postérieur**"
             - diastasis interépineux ou articulaire postérieur
             - subluxation du corps vertébral > 2 mm
-            - fracture du processus épineux 
-
-
-=== "angioMI"
-    ```
-    Acquisition hélicoïdale abdomino-pelvienne et sur les membres inférieurs après injection de produit de contraste au temps artériel.
-
-    Athéromatose calcifiée de l'aorte et de ses branches.
-    Perméabilité sans sténose significative des artères rénales et de l'AMS.
-
-    A droite :
-    Perméabilité sans sténose significative des artères iliaques.
-
-    A gauche :
-    Perméabilité sans sténose significative des artères iliaques.
-
-    Par ailleurs :
-    Pas d'épanchement péritonéal ni d'adénomégalie.
-    Surrénales, reins, foie, vésicule, pancréas et rate sans particularité.
-    Troubles ventilatoires banals dans les bases pulmonaires.
-    Pas d'anomalie dans le cadre osseux.
-    ```
-
-=== "PDC"
-
-    !!! danger "[Réactions d'hypersensibilité](https://www.radiologie.fr/sites/www.radiologie.fr/files/medias/documents/CIRTACI%20Fiche%20Allergie%2029%2009%202009_0.pdf){:target="_blank"} = 10✝/an en France"
-        - immédiate = urticaire/angiœdème/anaphylaxie = [doser tryptase](https://cep-1f48c.kxcdn.com/wp-content/uploads/2023/07/ITEM_338_ANAPHYLAXIE_2023.pdf){:target="_blank"} H0-H2-H24
-        - non allergique = érythème/urticaire localisé = prémédication anti-H1 1h avant
-        <figure markdown="span">
-            ![](assets/hypersensibilite.jpg){width=520"}  
-        </figure>
-
-        | grade | symptômes  |  PEC | 
-        | :----------: | :-------: | :----------: | 
-        | I | érythème, urticaire, angiœdème | polaramine + surveillance 30' | 
-        | II | hypoTA, tachy<3, dyspnée, nausées | remplissage NaCl |
-        | III | choc anaphylactique | adré IM 0.5 mg, O<sup>2</sup>, ventoline | 
-
-    !!! tip "[Allaitement](https://www.lecrat.fr/9781/){:target="_blank"}"
-        - 1/2 vie d'élimination de 2 heures
-        - ↕ 4h sauf pour Omnipaque et Visipaque
-        - si > 14 SA, risque théorique de [dysthyroïdie](https://www.sfip-radiopediatrie.org/wp-content/uploads/2018/07/Elefant_trousseau_2016.pdf){:target="_blank"} foetale transitoire
-
-    !!! tip "[Grossesse](https://www.lecrat.fr/9775/){:target="_blank"}"
-        - [dose à l'utérus](https://www.lecrat.fr/9777/){:target="_blank"} << 100 mGy (seuil à risque)
-        - nombreuses études rassurantes, même au 1<sup>er</sup> trimestre
-
-    !!! warning "[Extravasation](https://www.radiologie.fr/sites/www.radiologie.fr/files/medias/documents/CIRTACI%20fiche%20extravasation_0.pdf){:target="_blank"} 1/500"
-        - **aspiration** via le cathéter puis expression cutanée
-        - **surélévation** du membre pdt 3h si gravité
-        - **glace** pdt 20' puis /h pdt 6h
-        ```
-        L'injection de produit de contraste s'est compliquée d'une extravasation d'environ  ml étendue sur  cm. Consignes données de surélévation du membre pendant 3 heures et d'application de glace toutes les heures pendant 6 heures. L'évolution attendue est à la résolution en 24 à 48 heures; à défaut, il conviendra de prendre un avis médical.
-        ```
-        - /!\ sd des loges = paresthésies et parésie => avis chir. plastique
-
-    !!! warning "[IRA post-contraste](https://www.radiologie.fr/sites/www.radiologie.fr/files/medias/documents/CIRTACI%20Fiche%20Rein_2020_2_4_0.pdf){:target="_blank"} (< J3 ↗ créat ≥ 0,3 mg/dL)"
-        - risque ssi **DFG < 30 => 10 mL/kg NaCl** réparti avant et après
-        - **> 4h entre deux** injections / > 48h si DFG < 30 ou dialyse
-        - **myélome** => corriger l'hyperCa<sup>2+</sup> (∅ risque si ∅ d'IRénale)
-        - **metformine** => PAS d'↕ (sauf IRA : ↕ pdt 48h après l'inj)
-
-    !!! warning "[Hyperthyroïdie non équilibrée](https://www.radiologie.fr/sites/www.radiologie.fr/files/medias/documents/CIRTACI%20Fiche%20Thyro%C3%AFde%2029%2009%202009_0.pdf){:target="_blank"}"
-        - CI absolue
-        - scintigraphie thyroïdienne et IRA-thérapie > M2 après injection
+            - fracture du processus épineux    

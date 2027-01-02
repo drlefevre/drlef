@@ -29,19 +29,6 @@
         - sur hypertrophie du ligament arqué médian = peut être sectionné au bloc
         - sur athérome = **CI ligature art. gastro-duodénale** (arcade de suppléance via l'AMS)
 
-=== "VB"
-
-    <figure markdown="span">
-        ![](assets/VBmodales.jpg){width="600"}  
-        ![](assets/VBvariantes.jpg){width="500"}
-        variantes : 20% trifurcation biliaire /  10% abouchement à G du post D / 2% **glissement du secteur post D**  
-        <br>
-        ![](assets/VBcystique.jpg){width="500"}
-        variantes d'**abouchement du cystique** : 1% proche de la convergence / 1% dans le post D / 5% sur le bord G  
-        <br>
-        ![](assets/VBhepcystique.jpg){width="500"}
-        5% **canal hépatocystique** / canal de Luschka (reliquat embrylogique, pas de communication)
-    </figure>
 
 === "Omentums"
 
@@ -55,6 +42,7 @@
         [![](assets/anatomentum.jpg){width="600"}](https://pepite-depot.univ-lille.fr/LIBRE/Th_Medecine/2023/2023ULILM193.pdf){:target="_blank"} 
     </figure>
 
+
 === "Carcinose"
 
     <figure markdown="span">
@@ -66,6 +54,7 @@
         [![](assets/carcinose p.webp){width="900"}](https://link.springer.com/article/10.1007/s00330-024-10817-1#Fig5){:target="_blank"}  
         [nodules péritonéaux calcifiés](https://radiopaedia.org/articles/peritoneal-calcification){:target="_blank"}  (psammomes) = cystadénocarcinome ovarien +++
     </figure>
+
 
 === "Montages chirurgicaux"
 

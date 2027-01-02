@@ -2,13 +2,30 @@ site_name: Notes radiologiques
 
 nav:
   - Examens:
-    - index.md
-    - Radio.md
-    - Scanner.md
-    - IRM neuro.md
-    - IRM dig uro.md
-    - IRM femme.md
-    - interventionnel.md
+    - Echo:
+      - index.md
+      - Echo cervicale.md
+      - Echo paroi.md
+      - Echo pédia.md
+    - Radio: 
+      - Radio thorax.md
+      - Radio rachis.md
+      - Radio membres.md
+      - Radio autres.md
+    - Scanner:
+      - Scanner crâne ORL.md
+      - Scanner TAP.md
+      - Scanner ostéo.md
+      - Scanner autres.md
+    - IRM:
+      - IRM neuro.md
+      - IRM dig uro.md
+      - IRM femme.md
+      - IRM rachis.md
+    - Gestes:
+      - Interv drainages.md
+      - Interv biopsies.md
+      - Interv stomies.md
   - Outils:
     - PSAd: outils/PSAd.md
     - Dose: outils/dose.md
@@ -39,11 +56,8 @@ nav:
       - PID: thorax/PID.md
     - Cardio:
       - EI : cardio/EI.md
-      - FA: cardio/FA.md
       - AAo: cardio/AAo.md
       - Malfo: cardio/malfo.md
-      - Score CAC: cardio/cac.md
-      - CAD-RADS: cardio/cadrads.md
       - Dissection Ao: cardio/dissec.md
     - Neuro:
       - SEP: neuro/SEP.md
@@ -71,13 +85,10 @@ nav:
       - Malformations: uro/malfo.md
     - Dig:
       - Anat: dig/anatomie.md
-      - Foie: dig/foie.md
-      - Rate: dig/rate.md
       - Intestin: dig/intestin.md
       - Pancréas: dig/pancreas.md
       - Surrénales: dig/surrénales.md
       - Œsophage: dig/oesophage.md
-      - Urg péd: dig/pedia.md
     - Os:
       - Echo et Rx: os/echorx.md
       - Inflammatoire: os/inflammatoire.md
